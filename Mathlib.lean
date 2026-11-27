@@ -3752,6 +3752,7 @@ public import Mathlib.Combinatorics.Additive.SmallTripling
 public import Mathlib.Combinatorics.Additive.SubsetSum
 public import Mathlib.Combinatorics.Additive.VerySmallDoubling
 public import Mathlib.Combinatorics.CSP.Boolean.Characterizations
+public import Mathlib.Combinatorics.CSP.Boolean.Post
 public import Mathlib.Combinatorics.CSP.Polymorphism
 public import Mathlib.Combinatorics.CSP.Reduction
 public import Mathlib.Combinatorics.Colex
